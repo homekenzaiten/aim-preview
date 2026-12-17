@@ -1,0 +1,403 @@
+<!DOCTYPE html><html lang="ja"><head><meta name="robots" content="noindex,nofollow"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap"><meta charset="utf-8">
+
+<style>
+:root{--navy:#1f3354;--sun:#ffd23f;--or:#ff8a1f;--or-d:#e36f05;--mint:#3cc8a0;--blue:#3d8bfd;--cream:#fffaf0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;background:var(--cream);color:var(--navy);font-family:"Zen Kaku Gothic New",sans-serif;font-size:15px;line-height:1.9;letter-spacing:.04em}
+html,body{overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.mg{font-family:"Zen Maru Gothic";font-weight:900}
+header{position:absolute;top:24px;left:40px;right:40px;z-index:10;display:flex;align-items:center;justify-content:space-between;background:#fff;border-radius:60px;padding:12px 14px 12px 30px;box-shadow:0 8px 24px rgba(31,51,84,.1)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo b{font-family:"Quicksand";font-weight:700;font-size:32px;color:var(--or);letter-spacing:.02em;line-height:1}
+.logo small{font-size:11px;color:#7a8aa3;display:block;line-height:1.3}
+nav{display:flex;gap:26px;align-items:center;font-family:"Zen Maru Gothic";font-weight:700;font-size:14.5px}
+nav .tel{font-family:"Quicksand";font-weight:700;font-size:20px;line-height:1.1;text-align:right}
+nav .tel small{display:block;font-family:"Zen Kaku Gothic New";font-size:10px;color:#7a8aa3;font-weight:400}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:40px;padding:14px 28px;font-family:"Zen Maru Gothic";font-weight:700;font-size:16px;letter-spacing:.06em}
+.btn.or{background:var(--or);color:#fff;box-shadow:0 6px 0 var(--or-d)}
+.btn.white{background:#fff;color:var(--navy);box-shadow:0 6px 0 #d6e4f2}
+.btn.line{background:#06c755;color:#fff;box-shadow:0 6px 0 #04a045}
+/* hero */
+.hero{position:relative;height:900px;background:linear-gradient(180deg,#cdeefe 0%,#eaf8ff 55%,#fff6dc 100%);overflow:hidden}
+.hero .copy{position:absolute;left:90px;top:200px;z-index:3}
+.hero .pre{display:inline-block;background:#fff;border-radius:30px;padding:6px 20px;font-family:"Zen Maru Gothic";font-weight:700;color:var(--or);font-size:16px;box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.hero h1{font-family:"Zen Maru Gothic";font-weight:900;font-size:72px;line-height:1.35;letter-spacing:.04em;margin-top:22px}
+.hero h1 .mk{background:linear-gradient(transparent 62%,var(--sun) 62%);padding:0 4px}
+.hero h1 .c1{color:var(--or)}
+.hero .sub{font-family:"Zen Maru Gothic";font-weight:500;font-size:19px;margin-top:22px;line-height:1.9}
+.hero .btns{display:flex;gap:18px;margin-top:36px}
+.ph{position:absolute;overflow:hidden;box-shadow:0 18px 40px rgba(31,51,84,.18);border:8px solid #fff;z-index:2}
+.ph1{left:690px;top:170px;width:640px;height:470px;border-radius:200px 60px 200px 60px}
+.ph2{left:1150px;top:560px;width:250px;height:250px;border-radius:50%}
+.ph3{left:640px;top:600px;width:280px;height:200px;border-radius:40px}
+.tagp{position:absolute;z-index:4;background:#fff;border-radius:30px;padding:6px 16px;font-family:"Zen Maru Gothic";font-weight:700;font-size:13px;box-shadow:0 6px 14px rgba(0,0,0,.1)}
+.badge{position:absolute;z-index:5;width:132px;height:132px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"Zen Maru Gothic";font-weight:900;text-align:center;line-height:1.3;box-shadow:0 8px 20px rgba(0,0,0,.12);transform:rotate(-8deg)}
+.badge small{font-size:12px;font-weight:700}
+.deco{position:absolute;z-index:1}
+.wave{position:absolute;left:0;bottom:-1px;z-index:5}
+/* search */
+.search{position:relative;z-index:6;width:1180px;margin:-70px auto 0;background:#fff;border-radius:28px;box-shadow:0 16px 40px rgba(31,51,84,.12);padding:28px 36px;display:flex;align-items:center;gap:20px}
+.search .t{font-family:"Zen Maru Gothic";font-weight:900;font-size:20px;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.search .t i{width:40px;height:40px;border-radius:50%;background:var(--sun);display:flex;align-items:center;justify-content:center;font-style:normal}
+.sel{flex:1;border:2px solid #e3ebf5;border-radius:16px;padding:10px 18px;font-size:14px;color:#7a8aa3;display:flex;justify-content:space-between}
+.sel b{color:var(--navy)}
+/* service icons */
+.svc{width:1180px;margin:60px auto 0;display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.svc a{background:#fff;border-radius:24px;text-align:center;padding:14px 10px 16px;box-shadow:0 6px 16px rgba(31,51,84,.06);font-family:"Zen Maru Gothic";font-weight:900;font-size:15px;line-height:1.5}
+.svc a .im{height:96px;border-radius:16px;overflow:hidden;margin-bottom:10px}
+.svc a small{display:block;font-weight:500;font-size:11px;color:#7a8aa3}
+.sh{text-align:center;margin-bottom:54px}
+.sh .en{font-family:"Quicksand";font-weight:700;font-size:15px;letter-spacing:.2em;color:var(--or)}
+.sh h2{font-family:"Zen Maru Gothic";font-weight:900;font-size:44px;letter-spacing:.06em;line-height:1.5;margin-top:4px}
+.sh p{margin-top:10px;color:#5b6b85}
+section{position:relative}
+/* reno */
+.reno{padding:130px 0 120px}
+.reno-wrap{width:1240px;margin:0 auto;display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.reno .main{height:520px;border-radius:40px;overflow:hidden;position:relative;box-shadow:0 18px 40px rgba(31,51,84,.15)}
+.reno .main .lbl{position:absolute;left:20px;top:20px;background:var(--or);color:#fff;border-radius:30px;padding:4px 18px;font-family:"Zen Maru Gothic";font-weight:900}
+.reno .bfa{display:flex;gap:12px;margin-top:16px}
+.reno .bfa div{flex:1;height:130px;border-radius:20px;overflow:hidden;position:relative}
+.reno .bfa span{position:absolute;left:8px;top:8px;background:#fff;border-radius:20px;font-size:11px;padding:0 10px;font-weight:700}
+.reno h3{font-family:"Zen Maru Gothic";font-weight:900;font-size:40px;line-height:1.45}
+.reno h3 em{font-style:normal;color:var(--or)}
+.reno p{color:#5b6b85;margin-top:16px}
+.reno ul{list-style:none;margin-top:20px;display:grid;gap:10px}
+.reno li{background:#fff;border-radius:16px;padding:12px 18px;font-family:"Zen Maru Gothic";font-weight:700;display:flex;gap:10px;align-items:center}
+.reno li::before{content:"✓";width:26px;height:26px;border-radius:50%;background:var(--mint);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;flex:none}
+.reno .kikan{display:inline-block;margin-top:22px;background:var(--sun);border-radius:30px;padding:8px 22px;font-family:"Zen Maru Gothic";font-weight:900;font-size:18px}
+.gal{display:flex;gap:16px;margin:60px auto 0;width:1240px}
+.gal div{width:235px;height:190px;border-radius:24px;overflow:hidden;flex:none}
+.gal div:nth-child(even){margin-top:30px}
+/* pick */
+.pick{padding:120px 0;background:#eaf8ff}
+.cards{width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.card{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 10px 30px rgba(31,51,84,.08);position:relative}
+.card .img{height:250px;position:relative}
+.card .rib{position:absolute;top:18px;left:18px;font-family:"Zen Maru Gothic";font-weight:900;color:#fff;border-radius:30px;padding:4px 16px;font-size:14px}
+.card .heart{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--or);font-size:22px;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.card .body{padding:22px 26px 28px}
+.card .catch{font-family:"Zen Maru Gothic";font-weight:900;font-size:21px;line-height:1.5}
+.card .area{font-size:13px;color:#7a8aa3;margin-top:6px}
+.card .tags{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.card .tags span{font-size:12px;background:#eef6ff;color:var(--blue);border-radius:20px;padding:2px 12px;font-weight:700}
+.card .price{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;border-top:2px dashed #eef1f6;padding-top:14px}
+.card .price b{font-family:"Quicksand";font-size:36px;line-height:1;color:var(--or)}
+.card .price b small{font-family:"Zen Maru Gothic";font-size:16px}
+.card .price span{font-size:12.5px;color:#5b6b85;text-align:right;line-height:1.5}
+.card .price span em{font-style:normal;font-weight:700;color:var(--navy);font-size:16px}
+.more{text-align:center;margin-top:50px}
+/* omakase */
+.oma{padding:130px 0}
+.steps{width:1240px;margin:0 auto;display:flex;justify-content:space-between;position:relative}
+.steps::before{content:"";position:absolute;top:95px;left:100px;right:100px;border-top:4px dotted #ffc98f}
+.st{width:220px;text-align:center;position:relative}
+.st .ic{width:190px;height:190px;border-radius:50%;margin:0 auto;overflow:hidden;border:6px solid #fff;box-shadow:0 10px 24px rgba(31,51,84,.12);position:relative}
+.st .no{position:absolute;z-index:2;left:6px;top:0;width:50px;height:50px;border-radius:50%;background:var(--or);color:#fff;font-family:"Quicksand";font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 0 var(--or-d)}
+.st h3{font-family:"Zen Maru Gothic";font-weight:900;font-size:22px;margin-top:16px}
+.st p{font-size:13.5px;color:#5b6b85;line-height:1.8;margin-top:4px}
+.oma .bubble{width:760px;margin:60px auto 0;background:var(--sun);border-radius:60px;text-align:center;padding:22px;font-family:"Zen Maru Gothic";font-weight:900;font-size:22px;position:relative}
+.oma .bubble::before{content:"";position:absolute;top:-16px;left:50%;margin-left:-16px;border:16px solid transparent;border-top:0;border-bottom-color:var(--sun)}
+/* staff */
+.staff{background:#fff3e3;padding:120px 0}
+.staff-wrap{width:1240px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.staff .pics{position:relative;height:500px}
+.staff .pics div{position:absolute;overflow:hidden;border:8px solid #fff;box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.staff h3{font-family:"Zen Maru Gothic";font-weight:900;font-size:38px;line-height:1.5}
+.staff p{color:#5b6b85;margin-top:16px}
+.staff .names{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.staff .names div{background:#fff;border-radius:18px;padding:12px 16px;display:flex;gap:12px;align-items:center}
+.staff .names i{width:46px;height:46px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-style:normal;font-family:"Zen Maru Gothic";font-weight:900;color:#fff}
+.staff .names b{font-family:"Zen Maru Gothic";display:block;line-height:1.3}
+.staff .names small{font-size:11.5px;color:#7a8aa3}
+/* voice */
+.voice{padding:120px 0}
+.voices{width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.vc{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.06)}
+.vc .im{height:200px}
+.vc .bd{padding:24px 28px 28px}
+.vc .stars{color:var(--sun);font-size:18px}
+.vc h3{font-family:"Zen Maru Gothic";font-weight:900;font-size:19px;line-height:1.6;margin-top:4px}
+.vc p{font-size:13.5px;color:#5b6b85;margin-top:8px}
+.vc .who{font-size:12.5px;color:#7a8aa3;margin-top:12px;border-top:2px dashed #f0e6da;padding-top:10px}
+/* news */
+.news{background:#eaf8ff;padding:110px 0}
+.news-wrap{width:1240px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
+.pudding{background:#fff;border-radius:28px;padding:36px;display:flex;gap:26px;align-items:center;box-shadow:0 10px 30px rgba(31,51,84,.08);position:relative}
+.pudding .date{width:120px;height:120px;border-radius:26px;background:var(--or);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none}
+.pudding .date b{font-family:"Quicksand";font-size:44px;line-height:1}
+.pudding h3{font-family:"Zen Maru Gothic";font-weight:900;font-size:26px;line-height:1.45}
+.pudding .new{display:inline-block;background:#ff5a5a;color:#fff;font-family:"Quicksand";font-weight:700;border-radius:20px;padding:0 12px;font-size:13px}
+.nl{background:#fff;border-radius:28px;padding:20px 30px}
+.nl div{display:flex;gap:18px;padding:13px 0;border-bottom:2px dashed #eef1f6;font-size:14.5px}
+.nl div:last-child{border:0}
+.nl time{font-family:"Quicksand";font-weight:700;color:var(--or);flex:none}
+/* cta */
+.cta{background:var(--sun);padding:110px 0 120px;text-align:center;overflow:hidden}
+.cta h2{font-family:"Zen Maru Gothic";font-weight:900;font-size:46px;line-height:1.5}
+.cta p{margin-top:12px;font-size:17px}
+.cta .row{display:flex;gap:24px;justify-content:center;margin-top:44px;align-items:center}
+.cta .telbox{background:#fff;border-radius:30px;padding:18px 40px;text-align:left}
+.cta .telbox b{font-family:"Quicksand";font-size:42px;line-height:1.2;display:block}
+.cta .telbox small{font-size:12.5px;color:#5b6b85}
+footer{background:var(--navy);color:#cbd6e6;padding:70px 90px 36px;font-size:13px}
+footer .f{display:flex;justify-content:space-between}
+footer ul{list-style:none;columns:3;column-gap:60px;font-family:"Zen Maru Gothic";font-weight:700}
+footer .cp{margin-top:50px;font-size:11px;opacity:.6;font-family:"Quicksand"}
+.anno{position:absolute;background:#e5483a;color:#fff;font-size:13px;padding:4px 14px;border-radius:20px;z-index:20;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.25);line-height:1.7}
+.kari{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.5);color:#fff;font-size:10px;padding:1px 8px;border-radius:10px;z-index:3}
+</style><style id="spcss">html,body{width:100%!important;min-width:0!important;overflow-x:hidden!important}
+body{font-size:14px!important;line-height:1.85!important}
+.anno,.pagelabel,.deco,.badge,.tagp,.kari,.heart,.ht{display:none!important}
+/* header */
+header{position:sticky!important;top:0!important;left:0!important;right:0!important;margin:0!important;border-radius:0 0 22px 22px!important;padding:8px 10px 8px 16px!important;z-index:50!important}
+header .logo b{font-size:26px!important}header .logo small{font-size:9.5px!important}
+header nav{gap:8px!important}header nav>a,header nav .tel{display:none!important}
+header nav .btn{padding:8px 14px!important;font-size:12.5px!important;box-shadow:0 4px 0 var(--or-d)!important}
+#spm{width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;cursor:pointer;flex:none}
+#spmenu{display:none;position:absolute;top:0;left:0;right:0;min-height:700px;z-index:100;background:rgba(255,250,240,.98);padding:80px 30px 30px;font-family:"Zen Maru Gothic";font-weight:900;font-size:19px}
+#spmenu.open{display:block}#spmenu a{display:block;padding:14px 4px;border-bottom:2px dashed #f0dcc0}
+#spmenu .x{position:absolute;right:20px;top:18px;font-size:28px}
+#spmenu .tl{margin-top:24px;background:var(--or);color:#fff;border-radius:30px;text-align:center;padding:12px;font-family:Quicksand;font-size:22px}
+/* generic sections */
+.in,.wrap,.cards,.voices,.news-wrap,.staff-wrap,.reno-wrap,.steps,.gal,.svc,.search{width:auto!important;margin-left:16px!important;margin-right:16px!important}
+.sec{padding:56px 0!important}
+.sh{margin-bottom:28px!important}.sh h2{font-size:25px!important;letter-spacing:.03em!important}
+h1{font-size:30px!important;line-height:1.4!important}h2{font-size:24px!important}h3{font-size:20px!important}
+.btn{padding:12px 20px!important;font-size:14px!important}
+/* page hero */
+.phero{height:auto!important;padding:24px 18px 70px!important}
+.phero .tx{position:static!important;width:auto!important}
+.phero h1{font-size:28px!important}.phero p{font-size:14.5px!important}
+.phero .pic{position:relative!important;right:auto!important;top:auto!important;width:100%!important;height:200px!important;margin-top:20px;border-radius:90px 24px 90px 24px!important}
+.phero .sun{width:90px!important;height:90px!important;right:-20px!important;top:10px!important}
+.wave{width:100%!important}
+/* cta / footer */
+.cta{padding:56px 18px!important}.cta h2{font-size:24px!important}
+.cta .row{flex-direction:column!important;gap:16px!important}
+.cta .telbox{padding:12px 22px!important;width:100%;text-align:center!important}.cta .telbox b{font-size:28px!important}
+.cta .row .btn{width:100%;padding:16px!important;font-size:16px!important}
+footer{padding:40px 22px 24px!important}footer .f{flex-direction:column!important;gap:24px}footer ul{columns:2!important;column-gap:20px!important}
+table,tbody,tr{display:block;width:100%!important}th,td{display:block;width:100%!important}
+th{padding-bottom:2px!important}
+/* top hero */
+.hero{height:auto!important;padding:20px 18px 90px!important}
+.hero .copy{position:relative!important;left:auto!important;top:auto!important}
+.hero h1{font-size:38px!important;margin-top:12px!important}
+.hero .ph{position:relative!important;left:auto!important;top:auto!important}
+.hero .ph1{width:100%!important;height:250px!important;margin-top:24px;border-radius:110px 30px 110px 30px!important}
+.hero .ph2,.hero .ph3{display:none!important}
+.search{margin-top:-40px!important;padding:18px!important}
+.reno .main{height:240px!important}
+.staff .pics{height:auto!important;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.staff .pics div{position:relative!important;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important;width:auto!important;height:150px!important;transform:none!important}
+.steps::before{display:none}
+.st{width:auto!important}.st .ic{width:120px!important;height:120px!important}
+.oma .bubble{width:auto!important;margin:30px 16px 0!important;border-radius:30px!important;font-size:15px!important}
+.gal{overflow-x:auto;flex-wrap:nowrap!important}.gal div{width:160px!important;height:120px!important}
+/* reno */
+.big{height:460px!important}.big .tx{left:18px!important;right:18px;bottom:110px!important}.big h1{font-size:30px!important}
+.big .kikan{width:110px!important;height:110px!important;right:16px!important;bottom:16px!important}.big .kikan b{font-size:26px!important}
+.intro .im{height:230px!important}
+.ba{grid-template-columns:1fr!important;gap:6px}.ba .c div{height:200px!important}
+.flow div::after{display:none}
+/* detail */
+.gal[class]{}
+.cols{grid-template-columns:1fr!important}
+.pricebox .pr{font-size:40px!important}
+/* sell */
+.answer{flex-direction:column!important}.answer .im{width:100%!important;height:190px!important}
+.fl .n{top:120px!important}
+.form{padding:24px 18px!important}.fi{flex-wrap:wrap}.fi label{width:100%!important}
+/* company */
+.msg .ph{height:320px!important}
+.q{grid-template-columns:1fr!important;gap:6px!important}
+.mapbox{min-height:240px!important}
+/* round 2 */
+.search{display:block!important}.search>*{width:100%!important;margin-top:10px}
+.staff .names>*{writing-mode:horizontal-tb!important}
+.staff .names *{writing-mode:horizontal-tb!important}
+.st .ic{border-width:4px!important}
+.steps{display:grid!important;grid-template-columns:1fr 1fr!important;gap:18px!important}
+/* round 3 */
+*{writing-mode:horizontal-tb!important}
+.fi{display:block!important}.fi>*{width:100%!important;display:block!important;margin-top:4px}
+.pudding{flex-direction:column!important;align-items:flex-start!important}
+.fi div{flex-direction:column!important;align-items:stretch!important;gap:4px!important}.fi span{width:100%!important}
+.staff .names{grid-template-columns:1fr 1fr!important}.staff .names>*{flex-direction:column!important;text-align:center}
+.btn,.tabs span,.sort span{white-space:nowrap!important}
+.tabs{flex-wrap:wrap!important}
+.wrap .grid{grid-template-columns:1fr!important}
+.way,.ways>*{height:auto!important;min-height:0!important}
+.plan table{display:table!important;width:calc(100% - 32px)!important;margin:14px 16px 0!important}.plan tbody{display:table-row-group!important}.plan tr{display:table-row!important}
+.plan th,.plan td{display:table-cell!important;width:auto!important}
+.area{flex-direction:column!important;gap:12px!important}
+.way .big{height:auto!important;font-size:30px!important}
+</style><style>.anno,.pagelabel{display:none!important}[data-go],#spm,#spx{cursor:pointer}[data-go]:hover{opacity:.85}</style></head><body>
+
+<header>
+ <div class="logo" data-go="top"><b>aim</b><div><small>アイム株式会社</small><small>仙台・宮城の不動産</small></div></div>
+ <nav><a data-go="list">物件をさがす</a><a data-go="reno">木のリノベ</a><a data-go="sell">売りたい・遺品整理</a><a data-go="akiya">空き家管理</a><a data-go="company">会社のこと</a>
+  <div class="tel">022-353-7041<small>8:30〜18:00（水曜定休）</small></div>
+  <span class="btn or" style="padding:12px 24px;font-size:15px" data-go="contact">無料相談 ♪</span><span id="spm">☰</span></nav>
+</header>
+
+<section class="hero">
+ <svg class="deco" style="left:1220px;top:110px" width="200" height="200"><circle cx="100" cy="100" r="90" fill="#ffd23f" opacity=".3"></circle><circle cx="100" cy="100" r="60" fill="#ffd23f"></circle></svg>
+ <svg class="deco" style="left:610px;top:120px" width="140" height="160" viewBox="0 0 140 160"><path d="M40 60 Q34 110 46 158" stroke="#7a8aa3" fill="none" stroke-width="1.5"></path><ellipse cx="40" cy="35" rx="22" ry="27" fill="#ff8a1f"></ellipse><path d="M80 55 Q86 110 74 158" stroke="#7a8aa3" fill="none" stroke-width="1.5"></path><ellipse cx="80" cy="30" rx="22" ry="27" fill="#3cc8a0"></ellipse><path d="M112 70 Q104 110 110 158" stroke="#7a8aa3" fill="none" stroke-width="1.5"></path><ellipse cx="112" cy="46" rx="20" ry="25" fill="#3d8bfd"></ellipse></svg>
+ <div class="copy">
+  <span class="pre">仙台・宮城の住まいのことなら、アイム！</span>
+  <h1><span class="mk">家から、</span><br><span class="c1">“たのしい”</span>が<br>はじまる。</h1>
+  <p class="sub">買う・借りる・売る・整える・リノベする。<br>住まいのこと、ぜんぶ まるっと おまかせください。</p>
+  <div class="btns"><span class="btn or" data-go="list">🏠 物件をさがす</span><span class="btn white" data-go="contact">💰 売却・査定の相談</span></div>
+ </div>
+ <div class="ph ph1"><img src="../img/sk_gallery21.jpg"></div>
+ <div class="ph ph3"><img src="../img/home_loop-image06.jpg"></div>
+ <div class="ph ph2"><img src="../img/company_staff-work-img-01.jpg"></div>
+ <span class="tagp" style="left:1060px;top:600px">🌲 木のマンションリノベ</span>
+ <span class="tagp" style="left:1190px;top:808px">😊 明るい店内でお待ちしてます</span>
+ <div class="badge" style="left:1290px;top:330px;background:var(--or);color:#fff"><small>ご相談・査定</small><span style="font-size:30px">無料！</span></div>
+ <div class="badge" style="left:560px;top:430px;background:#fff;color:var(--navy);transform:rotate(8deg);width:120px;height:120px"><small>宮城で</small><span style="font-size:28px;font-family:Quicksand">26<span style="font-size:15px;font-family:'Zen Maru Gothic'">年</span></span><small>創業2000年</small></div>
+ <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" height="80" width="1440"><path d="M0 40 C240 0 480 80 720 40 C960 0 1200 80 1440 40 V80 H0Z" fill="#fffaf0"></path></svg>
+ <div class="anno" style="left:760px;top:150px">① 今のサイトの写真（リノベ施工例・戸建・店内）をそのまま使用</div>
+</section>
+
+<div class="search">
+ <div class="t"><i>🔍</i>おうちをさがす</div>
+ <div class="sel">買う／借りる<b>買う ▾</b></div>
+ <div class="sel">エリア<b>仙台市宮城野区 ▾</b></div>
+ <div class="sel">種別<b>中古一戸建て ▾</b></div>
+ <span class="btn or" style="padding:12px 34px">検索</span>
+</div>
+
+<div class="svc" style="grid-template-columns: 1fr 1fr !important; grid-template-rows: auto !important; gap: 10px !important;">
+ <a style="grid-area: auto !important;"><div class="im"><img src="../img/home_loop-image01.jpg"></div>物件を買いたい<small>土地・戸建・マンション</small></a>
+ <a style="grid-area: auto !important;"><div class="im"><img src="../img/home_loop-image05.jpg"></div>物件を借りたい<small>自社おすすめ賃貸</small></a>
+ <a style="grid-area: auto !important;"><div class="im"><img src="../img/sk_gallery04.jpg"></div>木のマンションリノベ<small>工期 約1カ月</small></a>
+ <a style="grid-area: auto !important;"><div class="im"><img src="../img/home_loop-image02.jpg"></div>売りたい・買取<small>現状のままでOK</small></a>
+ <a style="grid-area: auto !important;"><div class="im"><img src="../img/home_loop-image04.jpg"></div>遺品整理<small>処分・解体まで</small></a>
+ <a style="grid-area: auto !important;"><div class="im"><img src="../img/home_unoccupiedhouse-image.jpg"></div>空き家の管理<small>見回り代行</small></a>
+</div>
+
+<section class="reno" style="padding-top: 28px !important;">
+ <div class="sh"><div class="en">WOOD RENOVATION</div><h2>まるで、木の家に住むみたい。</h2><p>アイムいちおしの「木のマンションリノベーション」</p></div>
+ <div class="reno-wrap" style="grid-template-columns: 1fr !important; grid-template-rows: auto !important; gap: 18px !important;">
+  <div style="grid-area: auto !important;">
+   <div class="main"><img src="../img/sk_gallery20.jpg"><span class="lbl">After ✨</span></div>
+   <div class="bfa">
+    <div><img src="../img/common_before-img.png"></div>
+    <div><img src="../img/common_skeleton-img.png"></div>
+    <div><img src="../img/common_after-img.png"></div>
+   </div>
+  </div>
+  <div style="grid-area: auto !important;">
+   <h3>ありきたりなリノベじゃ、<br><em>ワクワクしない。</em></h3>
+   <p>サッシや玄関ドア・構造躯体はそのままに、内側をまるごと解体。間取りを自由に決められるスケルトンリノベで、木をふんだんに使った「あたらしい暮らし」をつくります。</p>
+   <ul><li>家族構成が変わって、今の間取りが合わない</li><li>家族の健康にはこだわりたい</li><li>住み替えは難しいけど、暮らしは変えたい</li></ul>
+   <span class="kikan">🔨 工期は着工から 約1カ月！</span>
+  </div>
+ </div>
+ <div class="gal">
+  <div><img src="../img/sk_gallery19.jpg"></div><div><img src="../img/sk_gallery01.jpg"></div><div><img src="../img/sk_gallery22.jpg"></div><div><img src="../img/sk_gallery07.jpg"></div><div><img src="../img/sk_gallery03.jpg"></div>
+ </div>
+ <div class="anno" style="left:100px;top:40px">② 今いちばん「欲しい！」を引き出せる写真＝木のリノベ施工例を大きく</div>
+</section>
+
+<section class="pick" style="padding-top: 28px !important;">
+ <div class="sh"><div class="en">PICK UP!</div><h2>いま、注目のおうち</h2><p>お知らせで公開中の物件を、写真つきでワクワク見せます。</p></div>
+ <div class="cards" style="grid-template-columns: 1fr !important; grid-template-rows: auto !important; gap: 18px !important;">
+  <div class="card" style="grid-area: auto !important;"><div class="img"><img src="../img/home_loop-image01.jpg"><span class="kari">写真は仮</span></div><span class="rib" style="background:var(--or)">NEW!</span><span class="heart">♥</span>
+   <div class="body"><div class="catch">庭いじりも、家庭菜園も。<br>のびのび暮らせる一戸建て</div><div class="area">📍 涌谷町字六軒町裏　／　中古一戸建て</div>
+   <div class="tags"><span>○LDK</span><span>駐車場あり</span><span>すぐ住める</span></div>
+   <div class="price" style="flex-direction: column !important; align-items: stretch !important;"><b style="font-size: 28px !important;">○○○<small>万円</small></b><span>月々のお支払い例<br><em>約○.○万円〜</em></span></div></div></div>
+  <div class="card" style="grid-area: auto !important;"><div class="img"><img src="../img/sk_gallery05.jpg"></div><span class="rib" style="background:var(--mint)">木のリノベ済</span><span class="heart">♡</span>
+   <div class="body"><div class="catch">木のぬくもりたっぷり！<br>カウンターキッチンのお部屋</div><div class="area">📍 仙台市 ○○区　／　リノベーションマンション</div>
+   <div class="tags"><span>○LDK</span><span>フルリノベ</span><span>収納たっぷり</span></div>
+   <div class="price" style="flex-direction: column !important; align-items: stretch !important;"><b style="font-size: 28px !important;">○○○<small>万円</small></b><span>月々のお支払い例<br><em>約○.○万円〜</em></span></div></div></div>
+  <div class="card" style="grid-area: auto !important;"><div class="img"><img src="../img/company_staff-work-img-02.jpg"><span class="kari">写真は仮</span></div><span class="rib" style="background:var(--blue)">事業用</span><span class="heart">♡</span>
+   <div class="body"><div class="catch">事務所つきで、すぐ始められる。<br>卸町エリアの売倉庫</div><div class="area">📍 仙台市若林区 卸町エリア　／　売倉庫</div>
+   <div class="tags"><span>事務所付</span><span>幹線道路近く</span></div>
+   <div class="price"><b style="font-size: 28px !important;">○○○<small>万円</small></b><span>くわしくは<br><em>お問い合わせを</em></span></div></div></div>
+ </div>
+ <div class="more"><span class="btn white" data-go="list">物件をもっと見る →</span></div>
+</section>
+
+<section class="oma" style="padding-top: 28px !important;">
+ <div class="sh"><div class="en">ALL IN ONE</div><h2>家具や遺品があっても大丈夫！<br>家のことは、まるっとアイムにおまかせ。</h2><p>相続物件も、現状のまま買い取ります。窓口はひとつでOK。</p></div>
+ <div class="steps" style="grid-template-columns: 1fr 1fr !important; grid-template-rows: auto !important; gap: 10px !important;">
+  <div class="st" style="grid-area: auto !important;"><div class="ic"><img src="../img/baikyaku_flow-image03.jpg"></div><span class="no">1</span><h3>ご相談</h3><p>電話・メール・LINEで<br>気軽にどうぞ</p></div>
+  <div class="st" style="grid-area: auto !important;"><div class="ic"><img src="../img/baikyaku_flow-image02.jpg"></div><span class="no">2</span><h3>現地調査</h3><p>出張費・料金は<br>一切かかりません</p></div>
+  <div class="st" style="grid-area: auto !important;"><div class="ic"><img src="../img/home_loop-image04.jpg"></div><span class="no">3</span><h3>遺品整理・片づけ</h3><p>クリーニングも<br>おまかせください</p></div>
+  <div class="st" style="grid-area: auto !important;"><div class="ic"><img src="../img/baikyaku_flow-image07.jpg"></div><span class="no">4</span><h3>解体</h3><p>古い建物も<br>まとめて対応</p></div>
+  <div class="st" style="grid-area: auto !important;"><div class="ic"><img src="../img/home_purchase-image.jpg"></div><span class="no">5</span><h3>買取・販売</h3><p>直接買取なら<br>スピーディー！</p></div>
+ </div>
+ <div class="bubble">💡「売るかどうか、まだ決めていない」段階でも大歓迎です！</div>
+</section>
+
+<section class="staff" style="padding-top: 28px !important;">
+ <div class="staff-wrap" style="grid-template-columns: 1fr !important; grid-template-rows: auto !important; gap: 18px !important;">
+  <div class="pics" style="grid-area: auto !important; grid-template-columns: 1fr !important; grid-template-rows: auto !important; gap: 18px !important;">
+   <div style="left: 0px; top: 0px; width: 420px; height: 300px; border-radius: 40px; grid-area: auto !important;"><img src="../img/company_staff-work-img-01.jpg"></div>
+   <div style="left: 210px; top: 220px; width: 340px; height: 250px; border-radius: 40px; grid-area: auto !important;"><img src="../img/company_staff-work-img-02.jpg"></div>
+   <div style="left: -10px; top: 310px; width: 170px; height: 220px; border-radius: 30px; background: rgb(255, 255, 255); grid-area: auto !important;"><img src="../img/company_illustration.jpg" style="object-fit:contain"></div>
+  </div>
+  <div style="grid-area: auto !important;">
+   <div class="sh" style="text-align:left;margin:0"><div class="en">ABOUT US</div></div>
+   <h3>明るいお店で、<br>笑顔でお待ちしています！</h3>
+   <p>完全地域密着で、ていねいな対応がモットー。「こころの植樹計画 ― WE ARE ONE」を合言葉に、心くばり・目くばり・気くばりを大切にしています。</p>
+   <div class="names" style="grid-template-columns: 1fr 1fr !important; grid-template-rows: auto !important; gap: 10px !important;">
+    <div style="grid-area: auto !important;"><i style="background:var(--or)">星</i><div><b>星 公徳</b><small>専務取締役</small></div></div>
+    <div style="grid-area: auto !important;"><i style="background:var(--mint)">高</i><div><b>高橋 昌弘</b><small>執行役員 部長</small></div></div>
+    <div style="grid-area: auto !important;"><i style="background:var(--blue)">関</i><div><b>関口 幸治</b><small>営業課長</small></div></div>
+    <div style="grid-area: auto !important;"><i style="background:#ff7aa2">新</i><div><b>新山 里美</b><small>営業事務</small></div></div>
+   </div>
+  </div>
+ </div>
+ <div class="anno" style="left:700px;top:60px">③ スタッフの笑顔写真を撮影して丸アイコンを差替え→親しみUP</div>
+</section>
+
+<section class="voice" style="padding-top: 28px !important;">
+ <div class="sh"><div class="en">VOICE</div><h2>お客様の笑顔、届いています</h2></div>
+ <div class="voices" style="grid-template-columns: 1fr !important; grid-template-rows: auto !important; gap: 18px !important;">
+  <div class="vc" style="grid-area: auto !important;"><div class="im"><img src="../img/baikyaku_comments-image01.jpg"></div><div class="bd"><div class="stars">★★★★★</div><h3>「遠方からでも、<br>全部まとめてお願いできました」</h3><p>（実際のお客様の声を掲載します）</p><div class="who">Aさん（30代・女性）／相続物件の売却</div></div></div>
+  <div class="vc" style="grid-area: auto !important;"><div class="im"><img src="../img/baikyaku_comments-image02.jpg"></div><div class="bd"><div class="stars">★★★★★</div><h3>「リノベした部屋に<br>毎日帰るのが楽しみです！」</h3><p>（実際のお客様の声を掲載します）</p><div class="who">Bさん（30代・男性）／木のマンションリノベ</div></div></div>
+  <div class="vc" style="grid-area: auto !important;"><div class="im"><img src="../img/baikyaku_comments-image03.jpg"></div><div class="bd"><div class="stars">★★★★★</div><h3>「空き家の心配が<br>なくなって、ほっとしました」</h3><p>（実際のお客様の声を掲載します）</p><div class="who">Cさん（60代・男性）／空き家の管理・見回り</div></div></div>
+ </div>
+</section>
+
+<section class="news">
+ <div class="sh"><div class="en">NEWS &amp; EVENT</div><h2>アイムのお知らせ</h2></div>
+ <div class="news-wrap" style="grid-template-columns: 1fr !important; grid-template-rows: auto !important; gap: 18px !important;">
+  <div class="pudding" style="grid-area: auto !important;"><div class="date"><span style="font-family:Quicksand">DEC</span><b style="font-size: 28px !important;">05</b></div><div><span class="new">NEW</span><h3>🍮 日本一に選ばれた<br>プリン直売会のお知らせ</h3><p style="color:#5b6b85;font-size:14px;margin-top:6px">不動産屋さんで、まさかのプリン！？お気軽にお立ち寄りください。</p></div></div>
+  <div class="nl" style="grid-area: auto !important;">
+   <div><time>2026.10.22</time>E-mailの確認について</div>
+   <div><time>2026.09.19</time>休業日のお知らせ</div>
+   <div><time>2026.09.03</time>【中古戸建】涌谷町字六軒町裏　物件公開中！！</div>
+   <div><time>2026.08.08</time>夏季休業のお知らせ</div>
+   <div><time>2026.08.03</time>卸町エリア 売倉庫（事務所付）販売中！</div>
+  </div>
+ </div>
+ <div class="anno" style="left:120px;top:50px">④ 実際のお知らせ。「プリン直売会」のような楽しい話題を大きく</div>
+</section>
+
+<section class="cta">
+ <h2>まずは気軽に、<br>おしゃべりしに来てください♪</h2>
+ <p>ご相談・査定・現地調査は無料。現状のままでご相談いただけます。</p>
+ <div class="row">
+  <div class="telbox"><small>お電話はこちら（8:30〜18:00／水曜定休）</small><b>📞 022-353-7041</b></div>
+  <span class="btn or" style="padding:22px 40px;font-size:19px" data-go="contact">✉ WEBで相談する</span>
+  <span class="btn line" style="padding:22px 40px;font-size:19px" data-go="contact">LINEで相談</span>
+ </div>
+</section>
+
+<footer>
+ <div class="f">
+  <div><div class="logo" data-go="top"><b>aim</b><div><small style="color:#cbd6e6">アイム株式会社</small></div></div>
+  <p style="margin-top:16px">〒983-0038 宮城県仙台市宮城野区新田4丁目16番7号<br>JR仙石線 小鶴新田駅 徒歩10分<br>TEL 022-353-7041　FAX 022-353-7043<br>宮城県知事免許（6）第4853号</p></div>
+  <ul><li data-go="list">物件を買う</li><li data-go="list">物件を借りる</li><li data-go="reno">木のマンションリノベ</li><li data-go="sell">売りたい・遺品整理</li><li data-go="akiya">空き家の管理・見回り</li><li>木造ムービングハウス</li><li data-go="company">企業情報</li><li data-go="contact">よくあるご質問</li><li data-go="contact">お問い合わせ</li></ul>
+ </div>
+ <div class="cp">© aim Co., Ltd. All Rights Reserved.</div>
+</footer>
+
+<div id="spmenu"><span class="x" id="spx">✕</span><a data-go="top">トップ</a><a data-go="list">物件をさがす</a><a data-go="reno">木のリノベ</a><a data-go="sell">売りたい・遺品整理</a><a data-go="akiya">空き家管理</a><a data-go="company">会社のこと</a><a data-go="contact">お問い合わせ</a><div class="tl">📞 022-353-7041</div></div></body></html>

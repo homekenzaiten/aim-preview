@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="ja"><head><meta name="robots" content="noindex,nofollow"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap"><meta charset="utf-8"><style>:root{--navy:#1f3354;--sun:#ffd23f;--or:#ff8a1f;--or-d:#e36f05;--mint:#3cc8a0;--blue:#3d8bfd;--cream:#fffaf0;--sky:#eaf8ff;--gray:#5b6b85}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{width:1440px;background:var(--cream);color:var(--navy);font-family:"Zen Kaku Gothic New",sans-serif;font-size:15px;line-height:1.9;letter-spacing:.04em}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.mg{font-family:"Zen Maru Gothic";font-weight:900}
+.qs{font-family:"Quicksand";font-weight:700}
+header{position:absolute;top:24px;left:40px;right:40px;z-index:10;display:flex;align-items:center;justify-content:space-between;background:#fff;border-radius:60px;padding:12px 14px 12px 30px;box-shadow:0 8px 24px rgba(31,51,84,.1)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo b{font-family:"Quicksand";font-weight:700;font-size:32px;color:var(--or);line-height:1}
+.logo small{font-size:11px;color:#7a8aa3;display:block;line-height:1.3}
+nav{display:flex;gap:26px;align-items:center;font-family:"Zen Maru Gothic";font-weight:700;font-size:14.5px}
+nav a.on{color:var(--or);border-bottom:3px solid var(--or)}
+nav .tel{font-family:"Quicksand";font-weight:700;font-size:20px;line-height:1.1;text-align:right}
+nav .tel small{display:block;font-family:"Zen Kaku Gothic New";font-size:10px;color:#7a8aa3;font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:40px;padding:14px 28px;font-family:"Zen Maru Gothic";font-weight:700;font-size:16px;letter-spacing:.06em}
+.btn.or{background:var(--or);color:#fff;box-shadow:0 6px 0 var(--or-d)}
+.btn.white{background:#fff;color:var(--navy);box-shadow:0 6px 0 #d6e4f2}
+.btn.line{background:#06c755;color:#fff;box-shadow:0 6px 0 #04a045}
+.btn.navy{background:var(--navy);color:#fff;box-shadow:0 6px 0 #0f1e36}
+/* page hero */
+.phero{position:relative;height:520px;background:linear-gradient(180deg,#cdeefe,#eaf8ff 60%,#fff6dc);overflow:hidden}
+.phero .tx{position:absolute;left:90px;top:150px;z-index:3;width:700px}
+.phero .en{font-family:"Quicksand";font-weight:700;color:var(--or);letter-spacing:.2em;font-size:15px}
+.phero h1{font-family:"Zen Maru Gothic";font-weight:900;font-size:46px;line-height:1.35;margin-top:4px}
+.phero p{font-family:"Zen Maru Gothic";font-weight:500;font-size:17px;margin-top:14px}
+.phero .crumb{font-size:12px;color:#7a8aa3;margin-top:18px}
+.phero .pic{position:absolute;right:60px;top:140px;width:600px;height:340px;border-radius:160px 40px 160px 40px;overflow:hidden;border:8px solid #fff;box-shadow:0 18px 40px rgba(31,51,84,.18);z-index:2}
+.phero .sun{position:absolute;right:30px;top:100px;width:150px;height:150px;border-radius:50%;background:var(--sun);opacity:.85;z-index:1}
+.wave{position:absolute;left:0;bottom:-1px;z-index:4}
+.sec{padding:100px 0;position:relative}
+.in{width:1240px;margin:0 auto}
+.sh{text-align:center;margin-bottom:50px}
+.sh .en{font-family:"Quicksand";font-weight:700;font-size:15px;letter-spacing:.2em;color:var(--or)}
+.sh h2{font-family:"Zen Maru Gothic";font-weight:900;font-size:40px;letter-spacing:.06em;line-height:1.5;margin-top:4px}
+.sh p{margin-top:8px;color:var(--gray)}
+.box{background:#fff;border-radius:28px;box-shadow:0 10px 30px rgba(31,51,84,.08)}
+.chip{display:inline-block;font-size:12px;background:#eef6ff;color:var(--blue);border-radius:20px;padding:2px 12px;font-weight:700}
+.rib{display:inline-block;font-family:"Zen Maru Gothic";font-weight:900;color:#fff;border-radius:30px;padding:3px 16px;font-size:13px}
+/* cta */
+.cta{background:var(--sun);padding:90px 0 100px;text-align:center}
+.cta h2{font-family:"Zen Maru Gothic";font-weight:900;font-size:40px;line-height:1.5}
+.cta p{margin-top:10px;font-size:16px}
+.cta .row{display:flex;gap:24px;justify-content:center;margin-top:36px;align-items:center}
+.cta .telbox{background:#fff;border-radius:30px;padding:16px 36px;text-align:left}
+.cta .telbox b{font-family:"Quicksand";font-size:38px;line-height:1.2;display:block}
+.cta .telbox small{font-size:12px;color:var(--gray)}
+footer{background:var(--navy);color:#cbd6e6;padding:60px 90px 30px;font-size:13px}
+footer .f{display:flex;justify-content:space-between}
+footer ul{list-style:none;columns:3;column-gap:60px;font-family:"Zen Maru Gothic";font-weight:700}
+footer .cp{margin-top:40px;font-size:11px;opacity:.6;font-family:"Quicksand"}
+.anno{position:absolute;background:#e5483a;color:#fff;font-size:13px;padding:4px 14px;border-radius:20px;z-index:20;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.25);line-height:1.7}
+.kari{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.5);color:#fff;font-size:10px;padding:1px 8px;border-radius:10px;z-index:3}
+.pagelabel{position:absolute;top:0;left:0;z-index:30;background:var(--navy);color:#fff;font-family:"Zen Maru Gothic";font-weight:900;font-size:14px;padding:4px 18px;border-radius:0 0 14px 0}
+</style>
+<style>
+.big{position:relative;height:760px;overflow:hidden}
+.big .tx{position:absolute;left:90px;bottom:90px;z-index:3;color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.35)}
+.big .tx .en{font-family:Quicksand;font-weight:700;letter-spacing:.2em}
+.big h1{font-family:"Zen Maru Gothic";font-weight:900;font-size:64px;line-height:1.35}
+.big p{font-family:"Zen Maru Gothic";font-weight:700;font-size:20px;margin-top:10px}
+.big::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.45))}
+.big .kikan{position:absolute;right:80px;bottom:90px;z-index:3;width:190px;height:190px;border-radius:50%;background:var(--sun);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"Zen Maru Gothic";font-weight:900;transform:rotate(-8deg);box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.big .kikan b{font-size:46px;line-height:1.1}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.intro h2{font-family:"Zen Maru Gothic";font-weight:900;font-size:38px;line-height:1.5}
+.intro h2 em{font-style:normal;color:var(--or)}
+.intro p{color:var(--gray);margin-top:16px}
+.intro .im{height:420px;border-radius:40px;overflow:hidden}
+.ba{display:grid;grid-template-columns:1fr 60px 1fr 60px 1fr;align-items:center}
+.ba .c{text-align:center}
+.ba .c div{height:240px;border-radius:28px;overflow:hidden;border:6px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.1)}
+.ba .c b{display:block;font-family:"Zen Maru Gothic";font-weight:900;font-size:20px;margin-top:12px}
+.ba .c small{color:var(--gray)}
+.ba .ar{text-align:center;font-size:34px;color:var(--or)}
+.merit{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.merit div{background:#fff;border-radius:24px;padding:26px 22px;text-align:center;box-shadow:0 8px 20px rgba(31,51,84,.06)}
+.merit i{font-size:44px;font-style:normal;display:block}
+.merit b{font-family:"Zen Maru Gothic";font-weight:900;font-size:19px;display:block;margin-top:6px}
+.merit p{font-size:13px;color:var(--gray);margin-top:6px}
+.gal{columns:4;column-gap:14px}
+.gal div{break-inside:avoid;margin-bottom:14px;border-radius:20px;overflow:hidden}
+.flow{display:flex;gap:14px}
+.flow div{flex:1;background:#fff;border-radius:22px;padding:22px 16px;text-align:center;position:relative;box-shadow:0 6px 16px rgba(0,0,0,.05)}
+.flow div::after{content:"▶";position:absolute;right:-13px;top:50%;margin-top:-10px;color:#ffc98f;font-size:14px}
+.flow div:last-child::after{display:none}
+.flow em{font-style:normal;font-family:Quicksand;font-weight:700;color:var(--or)}
+.flow b{display:block;font-family:"Zen Maru Gothic";font-weight:900;font-size:16px}
+.flow small{display:block;font-size:12px;color:var(--gray);line-height:1.6;margin-top:4px}
+.price{display:flex;align-items:center;gap:40px;padding:36px 50px;background:linear-gradient(90deg,#fff3e3,#fff)}
+.price h3{font-family:"Zen Maru Gothic";font-weight:900;font-size:28px;line-height:1.5}
+</style><style>.anno,.pagelabel{display:none!important}[data-go],#spm,#spx{cursor:pointer}[data-go]:hover{opacity:.85}</style></head>
+<body data-nav="木のリノベ" data-label="下層③ 木のマンションリノベーション"><header><div class="logo" data-go="top"><b>aim</b><div><small>アイム株式会社</small><small>仙台・宮城の不動産</small></div></div>
+<nav><a class="" data-go="list">物件をさがす</a><a class="on" data-go="reno">木のリノベ</a><a class="" data-go="sell">売りたい・遺品整理</a><a class="" data-go="akiya">空き家管理</a><a class="" data-go="company">会社のこと</a>
+<div class="tel">022-353-7041<small>8:30〜18:00（水曜定休）</small></div>
+<span class="btn or" style="padding:12px 24px;font-size:15px" data-go="contact">無料相談 ♪</span></nav></header>
+<section class="big"><img src="../img/sk_gallery21.jpg">
+ <div class="tx"><div class="en">WOOD RENOVATION</div><h1>マンションの一室が、<br>まるで「木の家」に。</h1><p>木の壁、木の床、木のオリジナル家具で、間取りもまるっと変更。</p></div>
+ <div class="kikan"><small>工期は着工から</small><b>約1カ月</b><small>※専有58㎡の例</small></div>
+</section>
+<section class="sec"><div class="in intro">
+ <div><div class="sh" style="text-align:left;margin:0"><div class="en">CONCEPT</div></div>
+ <h2>ありきたりなリノベじゃ、<br><em>ワクワクしない。</em></h2>
+ <p>マンションは気密が高い分、結露対策も必要です。木は常に呼吸していて、湿気を上手に調整し、空間を快適に保ってくれる自然の力があります。</p>
+ <p>サッシや玄関ドア・構造躯体はそのままに、それ以外を解体・撤去。自由に間取りを決められるスケルトンリノベーションです。<b style="color:var(--navy)">価格は一般的な材料のリノベとほぼ変わりません。</b></p></div>
+ <div class="im"><img src="../img/sk_gallery01.jpg"></div>
+</div></section>
+<section class="sec" style="background:var(--sky)"><div class="in">
+ <div class="sh"><div class="en">BEFORE / AFTER</div><h2>ゼロから、つくりなおす。</h2></div>
+ <div class="ba"><div class="c"><div><img src="../img/common_before-img.png"></div><b>Before</b><small>よくある間取りのお部屋</small></div><div class="ar">▶</div>
+ <div class="c"><div><img src="../img/common_skeleton-img.png"></div><b>Skeleton</b><small>構造だけを残して解体</small></div><div class="ar">▶</div>
+ <div class="c"><div><img src="../img/common_after-img.png"></div><b>After ✨</b><small>木に包まれる新しい暮らし</small></div></div>
+</div></section>
+<section class="sec"><div class="in">
+ <div class="sh"><div class="en">MERIT</div><h2>スケルトンリノベの、うれしいこと</h2></div>
+ <div class="merit"><div><i>📐</i><b>間取りは自由設計</b><p>キッチンや浴室など水まわりの移動もOK</p></div><div><i>🧩</i><b>ツギハギにならない</b><p>部分リフォームと違い、統一感のあるデザインに</p></div><div><i>🌡️</i><b>断熱性・遮音性アップ</b><p>住まいの基本性能をまるごと向上</p></div><div><i>🌿</i><b>健康な空間に</b><p>木が湿気を調整し、空気も気持ちいい</p></div></div>
+</div></section>
+<section class="sec" style="background:#fff3e3"><div class="in">
+ <div class="sh"><div class="en">GALLERY</div><h2>施工例ギャラリー</h2><p>写真をクリックすると大きく見られます</p></div>
+ <div class="gal" id="gal"><div style="height:230px"><img src="../img/sk_gallery19.jpg"></div><div style="height:300px"><img src="../img/sk_gallery02.jpg"></div><div style="height:200px"><img src="../img/sk_gallery04.jpg"></div><div style="height:260px"><img src="../img/sk_gallery06.jpg"></div><div style="height:230px"><img src="../img/sk_gallery20.jpg"></div><div style="height:300px"><img src="../img/sk_gallery08.jpg"></div><div style="height:200px"><img src="../img/sk_gallery03.jpg"></div><div style="height:260px"><img src="../img/sk_gallery09.jpg"></div><div style="height:230px"><img src="../img/sk_gallery22.jpg"></div><div style="height:300px"><img src="../img/sk_gallery05.jpg"></div><div style="height:200px"><img src="../img/sk_gallery07.jpg"></div><div style="height:260px"><img src="../img/sk_gallery10.jpg"></div><div style="height:230px"><img src="../img/sk_gallery11.jpg"></div><div style="height:300px"><img src="../img/sk_gallery01.jpg"></div></div>
+</div></section>
+<section class="sec"><div class="in">
+ <div class="sh"><div class="en">FLOW</div><h2>リノベーションの流れ</h2></div>
+ <div class="flow"><div><em>01</em><b>ご相談</b><small>理想の暮らしを<br>聞かせてください</small></div><div><em>02</em><b>現地調査</b><small>お部屋の状態を<br>確認します</small></div><div><em>03</em><b>プラン・お見積り</b><small>間取りと木の<br>使い方をご提案</small></div><div><em>04</em><b>管理組合へ申請</b><small>手続きも<br>サポートします</small></div><div><em>05</em><b>着工〜完成</b><small>約1カ月で<br>完成！</small></div><div><em>06</em><b>お引渡し</b><small>アフターも<br>安心です</small></div></div>
+ <div class="price box" style="margin-top:50px"><div style="font-size:60px">🏢</div><div><h3>中古マンション探しから、リノベまでまとめて。</h3><p style="color:var(--gray)">「物件 ＋ 木のリノベ」で、新築よりおトクに理想の住まいを。ローンも一本化できます。</p></div><span class="btn or" style="margin-left:auto;white-space:nowrap" data-go="contact">リノベ相談を予約</span></div>
+</div></section>
+<div class="anno" style="left:90px;top:800px">今のサイトの施工写真を全面に。写真の力で「住みたい！」を引き出す</div>
+
+<section class="cta"><h2>まずは気軽に、<br>おしゃべりしに来てください♪</h2>
+<p>ご相談・査定・現地調査は無料。現状のままでご相談いただけます。</p>
+<div class="row"><div class="telbox"><small>お電話はこちら（8:30〜18:00／水曜定休）</small><b>📞 022-353-7041</b></div>
+<span class="btn or" style="padding:20px 38px;font-size:18px" data-go="contact">✉ WEBで相談する</span><span class="btn line" style="padding:20px 38px;font-size:18px" data-go="contact">LINEで相談</span></div></section><footer><div class="f"><div><div class="logo" data-go="top"><b>aim</b><div><small style="color:#cbd6e6">アイム株式会社</small></div></div>
+<p style="margin-top:14px">〒983-0038 宮城県仙台市宮城野区新田4丁目16番7号<br>JR仙石線 小鶴新田駅 徒歩10分<br>TEL 022-353-7041　FAX 022-353-7043<br>宮城県知事免許（6）第4853号</p></div>
+<ul><li data-go="list">物件を買う</li><li data-go="list">物件を借りる</li><li data-go="reno">木のマンションリノベ</li><li data-go="sell">売りたい・遺品整理</li><li data-go="akiya">空き家の管理・見回り</li><li>木造ムービングハウス</li><li data-go="company">企業情報</li><li data-go="contact">よくあるご質問</li><li data-go="contact">お問い合わせ</li></ul></div>
+<div class="cp">© aim Co., Ltd. All Rights Reserved.</div></footer>
+
+</body></html>

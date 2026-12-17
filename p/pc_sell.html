@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="ja"><head><meta name="robots" content="noindex,nofollow"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap"><meta charset="utf-8"><style>:root{--navy:#1f3354;--sun:#ffd23f;--or:#ff8a1f;--or-d:#e36f05;--mint:#3cc8a0;--blue:#3d8bfd;--cream:#fffaf0;--sky:#eaf8ff;--gray:#5b6b85}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{width:1440px;background:var(--cream);color:var(--navy);font-family:"Zen Kaku Gothic New",sans-serif;font-size:15px;line-height:1.9;letter-spacing:.04em}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.mg{font-family:"Zen Maru Gothic";font-weight:900}
+.qs{font-family:"Quicksand";font-weight:700}
+header{position:absolute;top:24px;left:40px;right:40px;z-index:10;display:flex;align-items:center;justify-content:space-between;background:#fff;border-radius:60px;padding:12px 14px 12px 30px;box-shadow:0 8px 24px rgba(31,51,84,.1)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo b{font-family:"Quicksand";font-weight:700;font-size:32px;color:var(--or);line-height:1}
+.logo small{font-size:11px;color:#7a8aa3;display:block;line-height:1.3}
+nav{display:flex;gap:26px;align-items:center;font-family:"Zen Maru Gothic";font-weight:700;font-size:14.5px}
+nav a.on{color:var(--or);border-bottom:3px solid var(--or)}
+nav .tel{font-family:"Quicksand";font-weight:700;font-size:20px;line-height:1.1;text-align:right}
+nav .tel small{display:block;font-family:"Zen Kaku Gothic New";font-size:10px;color:#7a8aa3;font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:40px;padding:14px 28px;font-family:"Zen Maru Gothic";font-weight:700;font-size:16px;letter-spacing:.06em}
+.btn.or{background:var(--or);color:#fff;box-shadow:0 6px 0 var(--or-d)}
+.btn.white{background:#fff;color:var(--navy);box-shadow:0 6px 0 #d6e4f2}
+.btn.line{background:#06c755;color:#fff;box-shadow:0 6px 0 #04a045}
+.btn.navy{background:var(--navy);color:#fff;box-shadow:0 6px 0 #0f1e36}
+/* page hero */
+.phero{position:relative;height:520px;background:linear-gradient(180deg,#cdeefe,#eaf8ff 60%,#fff6dc);overflow:hidden}
+.phero .tx{position:absolute;left:90px;top:150px;z-index:3;width:700px}
+.phero .en{font-family:"Quicksand";font-weight:700;color:var(--or);letter-spacing:.2em;font-size:15px}
+.phero h1{font-family:"Zen Maru Gothic";font-weight:900;font-size:46px;line-height:1.35;margin-top:4px}
+.phero p{font-family:"Zen Maru Gothic";font-weight:500;font-size:17px;margin-top:14px}
+.phero .crumb{font-size:12px;color:#7a8aa3;margin-top:18px}
+.phero .pic{position:absolute;right:60px;top:140px;width:600px;height:340px;border-radius:160px 40px 160px 40px;overflow:hidden;border:8px solid #fff;box-shadow:0 18px 40px rgba(31,51,84,.18);z-index:2}
+.phero .sun{position:absolute;right:30px;top:100px;width:150px;height:150px;border-radius:50%;background:var(--sun);opacity:.85;z-index:1}
+.wave{position:absolute;left:0;bottom:-1px;z-index:4}
+.sec{padding:100px 0;position:relative}
+.in{width:1240px;margin:0 auto}
+.sh{text-align:center;margin-bottom:50px}
+.sh .en{font-family:"Quicksand";font-weight:700;font-size:15px;letter-spacing:.2em;color:var(--or)}
+.sh h2{font-family:"Zen Maru Gothic";font-weight:900;font-size:40px;letter-spacing:.06em;line-height:1.5;margin-top:4px}
+.sh p{margin-top:8px;color:var(--gray)}
+.box{background:#fff;border-radius:28px;box-shadow:0 10px 30px rgba(31,51,84,.08)}
+.chip{display:inline-block;font-size:12px;background:#eef6ff;color:var(--blue);border-radius:20px;padding:2px 12px;font-weight:700}
+.rib{display:inline-block;font-family:"Zen Maru Gothic";font-weight:900;color:#fff;border-radius:30px;padding:3px 16px;font-size:13px}
+/* cta */
+.cta{background:var(--sun);padding:90px 0 100px;text-align:center}
+.cta h2{font-family:"Zen Maru Gothic";font-weight:900;font-size:40px;line-height:1.5}
+.cta p{margin-top:10px;font-size:16px}
+.cta .row{display:flex;gap:24px;justify-content:center;margin-top:36px;align-items:center}
+.cta .telbox{background:#fff;border-radius:30px;padding:16px 36px;text-align:left}
+.cta .telbox b{font-family:"Quicksand";font-size:38px;line-height:1.2;display:block}
+.cta .telbox small{font-size:12px;color:var(--gray)}
+footer{background:var(--navy);color:#cbd6e6;padding:60px 90px 30px;font-size:13px}
+footer .f{display:flex;justify-content:space-between}
+footer ul{list-style:none;columns:3;column-gap:60px;font-family:"Zen Maru Gothic";font-weight:700}
+footer .cp{margin-top:40px;font-size:11px;opacity:.6;font-family:"Quicksand"}
+.anno{position:absolute;background:#e5483a;color:#fff;font-size:13px;padding:4px 14px;border-radius:20px;z-index:20;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.25);line-height:1.7}
+.kari{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.5);color:#fff;font-size:10px;padding:1px 8px;border-radius:10px;z-index:3}
+.pagelabel{position:absolute;top:0;left:0;z-index:30;background:var(--navy);color:#fff;font-family:"Zen Maru Gothic";font-weight:900;font-size:14px;padding:4px 18px;border-radius:0 0 14px 0}
+</style>
+<style>
+.cases{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.case{background:#fff;border-radius:26px;padding:26px 20px;text-align:center;position:relative;box-shadow:0 8px 20px rgba(31,51,84,.06)}
+.case .q{font-family:Quicksand;font-weight:700;color:var(--or);font-size:13px;letter-spacing:.15em}
+.case i{font-size:52px;font-style:normal;display:block;margin:6px 0}
+.case b{font-family:"Zen Maru Gothic";font-weight:900;font-size:17px;line-height:1.5;display:block}
+.answer{margin-top:40px;background:var(--or);color:#fff;border-radius:40px;padding:36px 50px;display:flex;align-items:center;gap:40px;position:relative}
+.answer::before{content:"";position:absolute;top:-22px;left:50%;margin-left:-22px;border:22px solid transparent;border-top:0;border-bottom-color:var(--or)}
+.answer h2{font-family:"Zen Maru Gothic";font-weight:900;font-size:36px;line-height:1.45}
+.answer p{font-size:16px;margin-top:8px}
+.answer .im{width:330px;height:220px;border-radius:30px;overflow:hidden;border:6px solid #fff;flex:none}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.fl{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 8px 20px rgba(31,51,84,.06);position:relative}
+.fl .im{height:160px}
+.fl .n{position:absolute;left:14px;top:126px;width:54px;height:54px;border-radius:50%;background:var(--or);color:#fff;font-family:Quicksand;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center;border:4px solid #fff}
+.fl .bd{padding:30px 20px 22px}
+.fl b{font-family:"Zen Maru Gothic";font-weight:900;font-size:18px}
+.fl p{font-size:13px;color:var(--gray);line-height:1.75;margin-top:4px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.vs .b{border-radius:30px;padding:36px;position:relative}
+.vs h3{font-family:"Zen Maru Gothic";font-weight:900;font-size:30px}
+.vs .rec{display:inline-block;border-radius:30px;padding:6px 20px;font-family:"Zen Maru Gothic";font-weight:900;margin-top:16px}
+.vs ul{list-style:none;margin-top:14px}
+.vs li{padding:8px 0;border-bottom:2px dashed rgba(0,0,0,.08)}
+.vs .crown{position:absolute;right:30px;top:-24px;background:var(--sun);border-radius:30px;padding:6px 20px;font-family:"Zen Maru Gothic";font-weight:900}
+.opt{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.opt div{background:#fff;border-radius:22px;padding:20px 12px;text-align:center;font-family:"Zen Maru Gothic";font-weight:900;box-shadow:0 6px 14px rgba(0,0,0,.05)}
+.opt div i{display:block;font-size:36px;font-style:normal}
+.opt small{display:block;font-weight:500;font-size:11.5px;color:var(--gray)}
+.form{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center;padding:40px 50px}
+.form h3{font-family:"Zen Maru Gothic";font-weight:900;font-size:30px;line-height:1.45}
+.fi{display:grid;gap:12px}
+.fi div{display:flex;gap:10px;align-items:center}
+.fi label{width:120px;font-size:13px;font-weight:700}
+.fi span{flex:1;border:2px solid #e3ebf5;border-radius:14px;padding:8px 14px;font-size:13px;color:#9aa6b8;background:#fbfdff}
+</style><style>.anno,.pagelabel{display:none!important}[data-go],#spm,#spx{cursor:pointer}[data-go]:hover{opacity:.85}</style></head>
+<body data-nav="売りたい・遺品整理" data-label="下層④ 不動産を売りたい・遺品整理"><header><div class="logo" data-go="top"><b>aim</b><div><small>アイム株式会社</small><small>仙台・宮城の不動産</small></div></div>
+<nav><a class="" data-go="list">物件をさがす</a><a class="" data-go="reno">木のリノベ</a><a class="on" data-go="sell">売りたい・遺品整理</a><a class="" data-go="akiya">空き家管理</a><a class="" data-go="company">会社のこと</a>
+<div class="tel">022-353-7041<small>8:30〜18:00（水曜定休）</small></div>
+<span class="btn or" style="padding:12px 24px;font-size:15px" data-go="contact">無料相談 ♪</span></nav></header>
+<section class="phero">
+ <div class="tx"><div class="en">SELL &amp; ESTATE CLEARING</div><h1>家具や遺品があっても、<br>そのままで大丈夫！</h1><p>相続した家も、古い家も。アイムが現状のまま買い取ります。</p><div class="crumb">HOME ＞ 不動産を売りたい・遺品整理</div></div>
+ <div class="pic"><img src="../img/baikyaku_flow-image02.jpg"></div>
+<div class="sun"></div><svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" height="60" width="1440"><path d="M0 30 C240 0 480 60 720 30 C960 0 1200 60 1440 30 V60 H0Z" fill="#fffaf0"></path></svg></section>
+<section class="sec"><div class="in">
+ <div class="sh"><div class="en">CASE</div><h2>こんなお悩み、ありませんか？</h2></div>
+ <div class="cases">
+  <div class="case"><div class="q">CASE 01</div><i>⏰</i><b>忙しくて、<br>手間をかけられない…</b></div>
+  <div class="case"><div class="q">CASE 02</div><i>🏚️</i><b>古い家だけど、<br>現状のまま売りたい…</b></div>
+  <div class="case"><div class="q">CASE 03</div><i>📦</i><b>遺品整理や処分にも<br>困っている…</b></div>
+  <div class="case"><div class="q">CASE 04</div><i>📄</i><b>相続の登記や手続きが<br>わからない…</b></div>
+ </div>
+ <div class="answer"><div><h2>まるっと、アイムにおまかせ！</h2><p>相続登記のご相談（司法書士のご紹介無料）から、遺品整理・クリーニング・解体・買取まで。窓口ひとつで、ぜんぶ片づきます。</p></div><div class="im"><img src="../img/baikyaku_flow-image01.jpg"></div></div>
+</div></section>
+<section class="sec" style="background:var(--sky)"><div class="in">
+ <div class="sh"><div class="en">FLOW</div><h2>ご相談から、お引渡しまで</h2><p>※一例です。さまざまなケースに柔軟に対応します。</p></div>
+ <div class="flow" id="flow"><div class="fl"><div class="im"><img src="../img/baikyaku_flow-image03.jpg"></div><span class="n">1</span><div class="bd"><b>ご相談</b><p>電話・メール・LINEでお気軽に。売るか決めていなくてもOK</p></div></div><div class="fl"><div class="im"><img src="../img/baikyaku_flow-image02.jpg"></div><span class="n">2</span><div class="bd"><b>状況確認・物件調査</b><p>現地で状況を確認。料金・出張費は一切かかりません</p></div></div><div class="fl"><div class="im"><img src="../img/baikyaku_flow-image08.jpg"></div><span class="n">3</span><div class="bd"><b>プラン・査定</b><p>お客様にぴったりのプランと査定見積りを作成</p></div></div><div class="fl"><div class="im"><img src="../img/baikyaku_flow-image01.jpg"></div><span class="n">4</span><div class="bd"><b>ご契約</b><p>内容にご納得いただいてからご契約</p></div></div><div class="fl"><div class="im"><img src="../img/baikyaku_flow-image04.jpg"></div><span class="n">5</span><div class="bd"><b>遺品整理・清掃</b><p>大切な品は一緒に仕分け。クリーニングも</p></div></div><div class="fl"><div class="im"><img src="../img/baikyaku_flow-image06.jpg"></div><span class="n">6</span><div class="bd"><b>残置物の処分</b><p>家具・家電もまとめて処分します</p></div></div><div class="fl"><div class="im"><img src="../img/baikyaku_flow-image07.jpg"></div><span class="n">7</span><div class="bd"><b>解体工事</b><p>必要に応じて、建物の解体まで対応</p></div></div><div class="fl"><div class="im"><img src="../img/baikyaku_flow-image05.jpg"></div><span class="n">8</span><div class="bd"><b>お引渡し・お支払い</b><p>スピーディーにお手続き完了！</p></div></div></div>
+</div></section>
+<section class="sec"><div class="in">
+ <div class="sh"><div class="en">BUYBACK PROGRAM</div><h2>「買取」と「仲介」、どっちがいい？</h2></div>
+ <div class="vs">
+  <div class="b" style="background:#fff3e3"><span class="crown">⚡ お急ぎの方に</span><h3 style="color:var(--or-d)">買取</h3><p>アイムがお客様の不動産を<b>直接</b>買い取ります。</p>
+   <ul><li>✅ 販売期間が不要で、すぐに現金化</li><li>✅ 仲介手数料がかからない</li><li>✅ ご近所に知られずに売却できる</li></ul><span class="rec" style="background:var(--or);color:#fff">お急ぎの方にオススメ！</span></div>
+  <div class="b" style="background:#e1edff"><span class="crown" style="background:#bfe0ff">💰 相場で売りたい方に</span><h3 style="color:var(--blue)">仲介</h3><p>アイムが購入希望の方を探し、売却を成立させます。</p>
+   <ul><li>✅ 相場に近い価格で売れる可能性</li><li>⏳ 買主が見つかるまで時間が必要</li><li>📄 仲介手数料・測量等のご負担あり</li></ul><span class="rec" style="background:var(--blue);color:#fff">じっくり売りたい方にオススメ！</span></div>
+ </div>
+</div></section>
+<section class="sec" style="background:#fff3e3"><div class="in">
+ <div class="sh"><div class="en">SUPPORT</div><h2>ご相談いただける内容</h2></div>
+ <div class="opt"><div><i>⚖️</i>相続登記の相談<small>司法書士ご紹介（無料）</small></div><div><i>📦</i>残置物処分・遺品整理<small>大切な品は一緒に仕分け</small></div><div><i>🧽</i>ハウスクリーニング<small>特殊清掃も対応</small></div><div><i>🏗️</i>解体工事<small>近隣への配慮も万全</small></div><div><i>🤝</i>買取・仲介販売<small>査定は無料です</small></div></div>
+</div></section>
+<section class="sec"><div class="in">
+ <div class="form box"><div><div class="sh" style="text-align:left;margin:0"><div class="en">FREE ASSESSMENT</div></div><h3>かんたん無料査定<br>最短60秒で入力完了！</h3><p style="color:var(--gray);margin-top:10px">「売るかどうか決めていない」段階でもOK。出張費・料金は一切かかりません。</p></div>
+  <div class="fi"><div><label>物件の種類</label><span>一戸建て／土地／マンション ▾</span></div><div><label>所在地</label><span>例）仙台市宮城野区新田</span></div><div><label>お悩み</label><span>☑ 遺品整理　☑ 解体　□ 相続登記</span></div><div><label>お名前・ご連絡先</label><span>お電話またはメールアドレス</span></div><span class="btn or" style="margin-top:6px" data-go="contact">無料で査定を依頼する →</span></div>
+ </div>
+</div></section>
+<div class="anno" style="left:90px;top:1460px">今のサイトの「流れ」写真8枚を、そのまま使用</div>
+
+<section class="cta"><h2>まずは気軽に、<br>おしゃべりしに来てください♪</h2>
+<p>ご相談・査定・現地調査は無料。現状のままでご相談いただけます。</p>
+<div class="row"><div class="telbox"><small>お電話はこちら（8:30〜18:00／水曜定休）</small><b>📞 022-353-7041</b></div>
+<span class="btn or" style="padding:20px 38px;font-size:18px" data-go="contact">✉ WEBで相談する</span><span class="btn line" style="padding:20px 38px;font-size:18px" data-go="contact">LINEで相談</span></div></section><footer><div class="f"><div><div class="logo" data-go="top"><b>aim</b><div><small style="color:#cbd6e6">アイム株式会社</small></div></div>
+<p style="margin-top:14px">〒983-0038 宮城県仙台市宮城野区新田4丁目16番7号<br>JR仙石線 小鶴新田駅 徒歩10分<br>TEL 022-353-7041　FAX 022-353-7043<br>宮城県知事免許（6）第4853号</p></div>
+<ul><li data-go="list">物件を買う</li><li data-go="list">物件を借りる</li><li data-go="reno">木のマンションリノベ</li><li data-go="sell">売りたい・遺品整理</li><li data-go="akiya">空き家の管理・見回り</li><li>木造ムービングハウス</li><li data-go="company">企業情報</li><li data-go="contact">よくあるご質問</li><li data-go="contact">お問い合わせ</li></ul></div>
+<div class="cp">© aim Co., Ltd. All Rights Reserved.</div></footer>
+
+</body></html>

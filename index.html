@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="ja"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>アイム HP改修案 お試しサイト</title>
+<meta name="claude:search" content="不動産会社ホームページのリニューアル案を、実際にクリックして確認できる見本サイト。トップ、物件一覧、物件詳細、リノベーション、売却、空き家管理、会社案内、お問い合わせの各ページを、パソコン表示とスマホ表示で切り替えて見られる。明るいオレンジと空色の、楽しい雰囲気のデザイン。">
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#e9edf2;font-family:system-ui,"Yu Gothic","Hiragino Sans",sans-serif}
+#bar{position:sticky;top:0;z-index:9;background:#1f3354;color:#fff;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
+#bar b{margin-right:8px;font-size:13px}#bar b small{display:block;font-weight:400;color:#ffd23f;font-size:11px}
+#bar button{border:0;border-radius:20px;padding:6px 12px;background:#2f4a74;color:#fff;font-size:12.5px;cursor:pointer}
+#bar button.on{background:#ff8a1f}
+#stage{position:relative;overflow:hidden;margin:0 auto}
+@media(max-width:700px){#bar{padding:6px 8px;gap:4px}#bar b{font-size:12px;width:100%}#bar button{padding:4px 9px;font-size:11px}}
+#mode{margin-right:10px;display:inline-flex;gap:4px;background:#0f1e36;border-radius:22px;padding:3px}#mode button.on{background:#3cc8a0}
+body.sp #stage{box-shadow:0 0 0 10px #1f3354,0 10px 40px rgba(0,0,0,.3);border-radius:24px;margin-top:20px;margin-bottom:30px}
+@media(max-width:700px){body.sp #stage{box-shadow:none;border-radius:0;margin:0}}
+#f{border:0;width:1440px;transform-origin:0 0;display:block;background:#fff}
+</style></head><body>
+<div id="bar"><b>アイム HP改修案・お試しサイト<small>※見本です。本物のサイトではありません。電話・送信ボタンは動きません。</small></b><span id="mode"><button data-m="pc">💻 PC表示</button><button data-m="sp">📱 スマホ表示</button></span><span id="tabs"></span></div>
+<div id="stage"><iframe id="f" title="preview"></iframe></div>
+<script>
+const H={"pc_top": 7726, "pc_list": 2941, "pc_detail": 3528, "pc_reno": 5540, "pc_sell": 4982, "pc_akiya": 3967, "pc_company": 4633, "pc_contact": 3397, "pc_sp1": 1052, "pc_sp2": 1052},SPK=['top','list','detail','reno','sell','akiya','company','contact'],PK=SPK.concat(['sp1','sp2']);
+const names=[['top','トップ'],['list','物件一覧'],['detail','物件詳細'],['reno','木のリノベ'],['sell','売りたい・遺品整理'],['akiya','空き家管理'],['company','会社のこと'],['contact','お問い合わせ'],['sp1','スマホ版（トップ）'],['sp2','スマホ版（下層）']];
+const f=document.getElementById('f'),stage=document.getElementById('stage'),tabs=document.getElementById('tabs');
+tabs.innerHTML=names.map(([k,n])=>`<button data-k="${k}">${n}</button>`).join(' ');
+tabs.onclick=e=>{const k=e.target.dataset.k;if(k)go(k)};
+let cur='top',mode=innerWidth<700?'sp':'pc';
+const modeEl=document.getElementById('mode');modeEl.onclick=e=>{const m=e.target.dataset.m;if(m){mode=m;go(SPK.includes(cur)||mode==='pc'?cur:'top')}};
+function fit(){const fw=mode==='sp'?Math.min(innerWidth,390):1440;f.style.width=fw+'px';const w=mode==='sp'?fw:Math.min(innerWidth,1440),s=w/fw;f.style.transform=`scale(${s})`;
+ let h=H['pc_'+cur]||3000;try{f.style.height='200px';h=f.contentDocument.documentElement.scrollHeight||h}catch(e){}
+ f.style.height=h+'px';stage.style.width=w+'px';stage.style.height=(h*s)+'px';}
+function go(k){if(mode==='sp'&&!SPK.includes(k))k='top';cur=k;location.hash=k;document.body.classList.toggle('sp',mode==='sp');
+ modeEl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));
+ tabs.querySelectorAll('button').forEach(b=>b.style.display=(mode==='sp'&&!SPK.includes(b.dataset.k))?'none':'');
+ tabs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
+ f.src='p/'+mode+'_'+k+'.html';window.scrollTo(0,0);}
+f.onload=()=>{const d=f.contentDocument;d.addEventListener('click',e=>{if(e.target.closest('#spm')){d.getElementById('spmenu').classList.add('open');scrollTo(0,0);return}if(e.target.closest('#spx')){d.getElementById('spmenu').classList.remove('open');return}const t=e.target.closest('[data-go]');if(t){e.preventDefault();go(t.dataset.go)}});
+ fit();setTimeout(fit,600);d.fonts&&d.fonts.ready.then(fit);};
+addEventListener('resize',fit);
+{const k=(location.hash||'#top').slice(1);go(PK.includes(k)?k:'top');}
+</script></body></html>
